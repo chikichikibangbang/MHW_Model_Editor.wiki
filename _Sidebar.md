@@ -1,4 +1,4 @@
-## [Home](https://github.com/chikichikibangbang/MHW_Model_Editor/wiki)
+# [Home](https://github.com/chikichikibangbang/MHW_Model_Editor/wiki)
 * ### [A](https://github.com/chikichikibangbang/MHW_Model_Editor/wiki)
 * ### [B](https://github.com/chikichikibangbang/MHW_Model_Editor/wiki)
 * ### [C](https://github.com/chikichikibangbang/MHW_Model_Editor/wiki)
